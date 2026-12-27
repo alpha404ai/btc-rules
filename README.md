@@ -54,4 +54,4 @@ do nothing                  $21,716        -65%       1     0
 
 Each rule is one line in `RULES`. Ask Claude Code: *"Add my rule: [your rule]. Run it next to the others. Don't change anything else."*
 
-Made with Claude Code by [@alpha404ai](https://x.com/alpha404ai).
+Made with Claude Code by [@EnthusiastXBT](https://x.com/EnthusiastXBT).
